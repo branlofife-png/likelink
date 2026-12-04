@@ -2,108 +2,80 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LikeLink - Owned by Brando</title>
+<title>LikeLink - Owned by Brandon</title>
 <style>
-body{background:#120A23;color:white;font-family:Arial;margin:0}
-.top{background:#1E1038;padding:12px;display:flex;justify-content:space-between;align-items:center}
-.logo{color:#FF6E00;font-size:26px;font-weight:bold}
+body{background:#128A2E;color:white;font-family:Arial;margin:0;padding-bottom:40px}
+.top{background:#128A2E;padding:12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.logo{color:#FF6B00;font-size:26px;font-weight:bold}
 .logo small{display:block;color:white;font-size:10px}
 button{border:0;border-radius:20px;padding:10px 16px;font-weight:bold;cursor:pointer}
-.orange{background:#FF6E00;color:white}
-.dark{background:#2E1B55;color:white;border:1px solid #FF6E00}
+.orange{background:#FF6B00;color:white}
+.dark{background:#2E1B55;color:white;border:1px solid #FF6B00}
 .countries{display:flex;gap:8px;overflow-x:auto;padding:12px}
-.countries button.active{background:#FF6E00}
-.card{background:#241543;margin:12px;border-radius:18px;padding:14px}
-.post-img{width:100%;border-radius:14px}
-.ai{background:#241543;margin:12px;border-radius:18px;padding:14px;border:2px solid #FF6E00}
-#chat{height:120px;overflow-y:auto;background:#1E1038;border-radius:12px;padding:10px;margin:10px 0}
-input{width:70%;padding:10px;border-radius:20px;border:0}
+.countries button.active{background:#FF6B00}
+.hero{text-align:center;padding:10px}
+.hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #FF6B00}
+.card{background:white;color:#111;border-radius:16px;margin:12px;padding:14px}
+.card img{width:100%;border-radius:12px}
+.badge{background:#FF6B00;color:white;padding:4px 10px;border-radius:20px;font-size:12px}
+.price{font-size:22px;font-weight:bold}
+.owner{background:#2E1B55;border-radius:16px;margin:12px;padding:16px;text-align:center}
+.owner img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #FF6B00}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin:6px 0;box-sizing:border-box}
+.footer{text-align:center;font-size:12px;opacity:.9;padding:10px}
 </style>
 </head>
 <body>
-
 <div class="top">
-  <div class="logo">LikeLink<small>OWNED BY BRANDO</small></div>
-  <button class="orange">JOIN</button>
+<div class="logo">LikeLink<small>Owned by Brandon • Made in Antigua</small></div>
+<div><button class="dark" onclick="document.body.style.background=document.body.style.background=='white'?'#128A2E':'white';document.body.style.color=document.body.style.color=='black'?'white':'black'">🌙 Dark</button> <button class="orange">+ Post</button></div>
 </div>
 
-<div style="padding:12px">
-  <h2>Brando @brando 👑 Owner</h2>
-  <p>248K Followers • 312 Posts</p>
-  <input id="postText" placeholder="What's linking today, Brando?">
-  <button class="orange" onclick="postIt()">Post</button>
-</div>
-
-<h3 style="padding:0 12px">🌍 Explore by Country</h3>
 <div class="countries">
-  <button class="dark active" onclick="filterCountry('All',this)">All</button>
-  <button class="dark" onclick="filterCountry('Antigua',this)">🇦🇬 Antigua</button>
-  <button class="dark" onclick="filterCountry('Jamaica',this)">🇯🇲 Jamaica</button>
-  <button class="dark" onclick="filterCountry('USA',this)">🇺🇸 USA</button>
-  <button class="dark" onclick="filterCountry('UK',this)">🇬🇧 UK</button>
-  <button class="dark" onclick="filterCountry('Nigeria',this)">🇳🇬 Nigeria</button>
-  <button class="dark" onclick="filterCountry('Barbados',this)">🇧🇧 Barbados</button>
-  <button class="dark" onclick="filterCountry('Canada',this)">🇨🇦 Canada</button>
+<button class="active">🌍 All</button><button>🇦🇬 Antigua</button><button>🇯🇲 Jamaica</button><button>🇹🇹 Trinidad</button><button>🇧🇧 Barbados</button><button>🇺🇸 USA</button><button>🇬🇧 UK</button><button>🇨🇦 Canada</button>
 </div>
 
-<div id="feed"></div>
-
-<div class="ai">
-  <h3>🤖 Sherriffa AI Assistant - Online</h3>
-  <p>Hi Brando, I'm Sherriffa, your AI assistant, how can I help you today?</p>
-  <div id="chat"></div>
-  <input id="aiInput" placeholder="Ask Sherriffa anything...">
-  <button class="orange" onclick="askSherriffa()">Send</button>
-  <br><br>
-  <button class="dark" onclick="quickAsk('Plan my post')">Plan my post</button>
-  <button class="dark" onclick="quickAsk('Trending in Jamaica')">Trending in Jamaica</button>
-  <button class="dark" onclick="quickAsk('Grow my followers')">Grow my followers</button>
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="Sherriffa">
+<h1>Hi, I'm Sherriffa 👋</h1>
+<p>Welcome to LikeLink! Buy, Sell & Connect in the Caribbean ❤️</p>
+<button class="orange">❤️ Follow Sherriffa</button>
+<button class="dark">💬 Message</button>
 </div>
 
-<script>
-let posts=[
- {name:"Alicia J.",country:"Antigua",text:"Sunset vibes in Antigua 🌅 Nothing beats island life! #Antigua #IslandLife"},
- {name:"Kofi Mensah",country:"Nigeria",text:"Link up in Lagos! Studio session with the family. LikeLink taking us global."},
- {name:"Maya",country:"Jamaica",text:"Jamaica to the world! New dance video loading... 🇯🇲"},
- {name:"Devon",country:"USA",text:"New York vibes! Who's linking up this weekend?"},
- {name:"Nia",country:"UK",text:"London calling! Brando's app is taking over 🇬🇧"},
- {name:"Shan",country:"Barbados",text:"Barbados beach day! LikeLink family forever ❤️"},
- {name:"Chris",country:"Canada",text:"Toronto in the house! Love this app 🇨🇦"}
-];
-function showPosts(filter="All"){
-  let html="";
-  posts.filter(p=>filter==="All"||p.country===filter).forEach(p=>{
-    html+=`<div class="card"><b>${p.name} • ${p.country}</b><p>${p.text}</p><button class="orange">❤️ Like</button> <button class="dark">💬 Comment</button></div>`;
-  });
-  document.getElementById("feed").innerHTML=html;
-}
-function filterCountry(c,btn){
-  document.querySelectorAll('.countries button').forEach(b=>b.classList.remove('active'));
-  btn.classList.add('active');
-  showPosts(c);
-}
-function postIt(){
-  let t=document.getElementById("postText").value;
-  if(!t) return;
-  posts.unshift({name:"Brando",country:"Antigua",text:t});
-  document.getElementById("postText").value="";
-  showPosts("All");
-}
-function quickAsk(q){ document.getElementById("aiInput").value=q; askSherriffa(); }
-function askSherriffa(){
-  let q=document.getElementById("aiInput").value;
-  if(!q) return;
-  let chat=document.getElementById("chat");
-  chat.innerHTML+=`<p><b>You:</b> ${q}</p>`;
-  let reply="I got you Brando! That's a great idea. Post it today at 7pm, use #LikeLink and tag 3 friends. Your link is growing! 🔥";
-  if(q.toLowerCase().includes("jamaica")) reply="Trending in Jamaica right now: Dancehall, food, and beach vibes! Post a Jamaica reel with #Jamaica #LikeLink 🇯🇲";
-  if(q.toLowerCase().includes("grow")) reply="To grow: Post 2x a day, reply to Sherriffa for ideas, and check Explore by Country to find new creators!";
-  if(q.toLowerCase().includes("plan")) reply="Your plan: 1. Morning story 2. Afternoon post about Antigua 3. Night reel. I can help you write it!";
-  chat.innerHTML+=`<p><b>Sherriffa:</b> ${reply}</p>`;
-  document.getElementById("aiInput").value="";
-  chat.scrollTop=chat.scrollHeight;
-}
-showPosts();
-</script>
+<div class="card">
+<span class="badge">🔥 HOT DEAL • Antigua</span>
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Watch">
+<h2>Stylish Watch - Like New</h2>
+<p>⭐ 4.9 • Seller: Sherriffa • St. John's, Antigua</p>
+<p class="price">$85 EC <span style="color:#FF6B00">• In Stock</span></p>
+<button class="orange" style="width:100%">🛒 Buy Now</button>
+</div>
+
+<div class="card">
+<span class="badge">✨ NEW • Jamaica</span>
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Sneakers">
+<h2>Red Nike Sneakers - Size 9</h2>
+<p>⭐ 5.0 • Seller: Brandon • Kingston</p>
+<p class="price">$120 USD</p>
+<button class="orange" style="width:100%">🛒 Buy Now</button>
+</div>
+
+<div class="owner">
+<img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Brandon">
+<h2>Brandon - Founder & Owner</h2>
+<p>From Green Bay, Antigua 🇦🇬 • Building LikeLink for the Caribbean</p>
+<button class="orange">Follow Brandon</button>
+</div>
+
+<div class="card">
+<h2>📝 Create a Post</h2>
+<input placeholder="What are you selling today?">
+<select><option>Choose Country</option><option>Antigua</option><option>Jamaica</option><option>Trinidad</option><option>Barbados</option><option>USA</option></select>
+<input placeholder="Price - e.g. $50 EC">
+<button class="orange" style="width:100%">Post to LikeLink 🚀</button>
+</div>
+
+<div class="footer">LikeLink © 2026 • Owned by Brandon • Antigua & Barbuda 🇦🇬<br>Made with ❤️ in the Caribbean</div>
 </body>
 </html>
