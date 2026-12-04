@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LikeLink - Owned by Brandon</title>
+<title>LikeLink - Owned by Brando</title>
 <style>
 *{box-sizing:border-box} body{margin:0;background:#170A2E;color:white;font-family:Arial}
 .top{display:flex;align-items:center;gap:10px;background:#170A2E;padding:10px;position:sticky;top:0;z-index:10;border-bottom:1px solid #333}
@@ -22,50 +22,48 @@
 .feed img.mainimg{width:100%;border-radius:14px;margin-top:10px}
 .country-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px} .country-grid div{background:#2A154A;padding:10px;border-radius:12px;font-size:14px;cursor:pointer;text-align:center} .country-grid .active{background:#FF6B00}
 .ai{display:flex;gap:10px;align-items:center} .ai img{width:50px;height:50px;border-radius:50%;border:2px solid #FF6B00}
-.chat{background:#2A154A;padding:10px;border-radius:12px;font-size:13px;margin-top:10px}
+.chat{background:#2A154A;padding:10px;border-radius:12px;font-size:13px;margin-top:10px;max-height:200px;overflow-y:auto}
 .likeBtn{cursor:pointer} .hidden{display:none}
+.aiBtn{background:#FF6B00;color:white;border:0;padding:12px 18px;border-radius:20px;font-weight:bold;font-size:16px;cursor:pointer}
 @media(max-width:900px){.left,.right{display:none} .main{padding:8px}}
 </style>
 </head>
 <body>
-<div class="top"><div class="logo">LikeLink<small>OWNED BY BRANDON</small></div><input class="search" id="searchBox" placeholder="🔍 Search LikeLink..."><button class="btn" onclick="alert('Create Post - Coming soon! What do you want to post, Brandon?')">+ Create</button></div>
-
+<div class="top"><div class="logo">LikeLink<small>OWNED BY BRANDO</small></div><input class="search" id="searchBox" placeholder="🔍 Search LikeLink..."><button class="btn" onclick="alert('Create Post - What do you want to post, Brando?')">+ Create</button></div>
 <div class="main">
 <div class="left">
-<div class="profile"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300"><h3 style="margin:6px 0 0">Brandon</h3><p style="color:#aaa;font-size:12px">@branlofife</p><p style="color:#FFD700;font-size:11px">⭐ OWNER • LIKE 🇦🇬</p></div>
+<div class="profile"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300"><h3 style="margin:6px 0 0">Brando</h3><p style="color:#aaa;font-size:12px">@branlofife</p><p style="color:#FFD700;font-size:11px">⭐ OWNER • LIKE 🇦🇬</p></div>
 <div class="stats"><div><b>248K</b><br>Followers</div><div><b>1.2K</b><br>Following</div><div><b>312</b><br>Posts</div></div>
 <p class="active" onclick="showPage('home',this)">🏠 Home</p><p onclick="showPage('explore',this)">🔍 Explore</p><p onclick="alert('Reels coming soon!')">🎬 Reels</p><p onclick="alert('You have 3 new messages!')">💬 Messages <span style="background:red;padding:2px 7px;border-radius:10px">3</span></p><p onclick="alert('You have 12 notifications!')">🔔 Notifications <span style="background:red;padding:2px 7px;border-radius:10px">12</span></p><p onclick="alert('Saved posts!')">🔖 Bookmarks</p><p onclick="alert('Marketplace coming soon!')">🛒 Marketplace</p><p onclick="alert('Settings')">⚙️ Settings</p>
 <button class="btn" style="width:100%" onclick="makePost()">+ Create Post</button>
 </div>
-
 <div class="center">
 <div id="homePage">
 <div class="card"><div class="stories">
 <div class="story" onclick="alert('Your Story - Add a story!')"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><br>Your Story</div>
-<div class="story" onclick="alert('Alicia story - Sunset in Antigua')"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><br>Alicia</div>
+<div class="story" onclick="alert('Alicia story')"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><br>Alicia</div>
 <div class="story" onclick="alert('Kofi story')"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><br>Kofi</div>
 <div class="story" onclick="alert('Maya story')"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200"><br>Maya</div>
-<div class="story" onclick="alert('Jamaica story')"><img src="https://images.unsplash.com/photo-1506794778202-cad84c0b8f9d?w=200"><br>Jamaica</div>
 </div></div>
-<div class="card"><div class="postbox"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><input id="postInput" placeholder="What's linking today, Brandon?"></div><p style="text-align:right"><button class="btn" onclick="makePost()">Post</button></p><div id="myPosts"></div></div>
-<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Alicia J.</b> <span style="color:#aaa">@alicia • 2h • Antigua</span><br>Sunset vibes in Antigua 🌅 #Antigua</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"><p><span class="likeBtn" onclick="likeThis(this)">❤️ <span>12400</span> Like</span> &nbsp; <span class="likeBtn" onclick="alert('Comments: Beautiful! 🔥')">💬 842 Comments</span></p></div>
+<div class="card"><div class="postbox"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><input id="postInput" placeholder="What's linking today, Brando?"></div><p style="text-align:right"><button class="btn" onclick="makePost()">Post</button></p><div id="myPosts"></div></div>
+<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Alicia J.</b> <span style="color:#aaa">@alicia • 2h • Antigua</span><br>Sunset vibes in Antigua 🌅</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"><p><span class="likeBtn" onclick="likeThis(this)">❤️ <span>12400</span> Like</span> &nbsp; <span class="likeBtn" onclick="alert('Comments: Beautiful!')">💬 842 Comments</span></p></div>
 </div>
-<div id="explorePage" class="hidden"><div class="card"><h2>🔍 Explore</h2><p>Trending in Antigua, Jamaica, Nigeria...</p><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800" style="width:100%;border-radius:14px"><p>🔥 Trending #1 - Lagos Studio Session</p><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" style="width:100%;border-radius:14px"><p>🔥 Trending #2 - Antigua Sunset</p></div></div>
+<div id="explorePage" class="hidden"><div class="card"><h2>🔍 Explore</h2><p>Trending in Antigua, Jamaica, Nigeria...</p><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800" style="width:100%;border-radius:14px"><p>🔥 Trending #1 - Lagos Studio</p></div></div>
 </div>
-
 <div class="right">
-<div class="card"><b>🌍 Explore by Country</b><p style="color:#aaa;font-size:12px">Tap a country to filter</p><div class="country-grid"><div class="active" onclick="filterCountry(this,'Antigua')">🇦🇬 Antigua</div><div onclick="filterCountry(this,'Jamaica')">🇯🇲 Jamaica</div><div onclick="filterCountry(this,'USA')">🇺🇸 USA</div><div onclick="filterCountry(this,'UK')">🇬🇧 UK</div><div onclick="filterCountry(this,'Nigeria')">🇳🇬 Nigeria</div><div onclick="filterCountry(this,'Barbados')">🇧🇧 Barbados</div></div><p id="countryMsg" style="color:#7CFF7C">Showing: Antigua</p></div>
-<div class="card"><b>Sherriffa AI Assistant</b><div class="ai"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Sherriffa AI</b><br><span style="color:#7CFF7C;font-size:12px">● Online</span></div></div><div class="chat" id="aiChat">Hi Brandon, I'm Sherriffa! How can I help you today?</div><div class="postbox" style="margin-top:10px"><input id="aiInput" placeholder="Ask Sherriffa..."><button class="btn" onclick="askAI()">➤</button></div></div>
-<div style="text-align:center;font-size:11px;color:#888">LikeLink © 2026 • Owned by Brandon</div>
+<div class="card"><b>🌍 Explore by Country</b><div class="country-grid"><div class="active" onclick="filterCountry(this,'Antigua')">🇦🇬 Antigua</div><div onclick="filterCountry(this,'Jamaica')">🇯🇲 Jamaica</div><div onclick="filterCountry(this,'USA')">🇺🇸 USA</div><div onclick="filterCountry(this,'UK')">🇬🇧 UK</div><div onclick="filterCountry(this,'Nigeria')">🇳🇬 Nigeria</div><div onclick="filterCountry(this,'Barbados')">🇧🇧 Barbados</div></div><p id="countryMsg" style="color:#7CFF7C">Showing: Antigua</p></div>
+<div class="card"><b>Sherriffa AI Assistant</b><div class="ai"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Sherriffa AI</b><br><span style="color:#7CFF7C;font-size:12px">● Online</span></div></div><div class="chat" id="aiChat">Hi Brando, I'm Sherriffa! Ask me anything. Try typing "hi" and press SEND.</div><div style="display:flex;gap:8px;margin-top:10px"><input id="aiInput" style="flex:1;background:#2A154A;border:0;color:white;padding:12px;border-radius:20px" placeholder="Ask Sherriffa..."><button class="aiBtn" onclick="askAI()">SEND</button></div></div>
+<div style="text-align:center;font-size:11px;color:#888">LikeLink © 2026 • Owned by Brando</div>
 </div>
 </div>
 <script>
 function showPage(page,el){document.querySelectorAll('.left p').forEach(p=>p.classList.remove('active'));el.classList.add('active');document.getElementById('homePage').classList.toggle('hidden',page!=='home');document.getElementById('explorePage').classList.toggle('hidden',page!=='explore');}
-function filterCountry(el,country){document.querySelectorAll('.country-grid div').forEach(d=>d.classList.remove('active'));el.classList.add('active');document.getElementById('countryMsg').innerText='Showing: '+country+' - Loading creators from '+country+'...';}
-function likeThis(el){let s=el.querySelector('span');let n=parseInt(s.innerText);s.innerText=n+1;el.style.color='#FF6B00';alert('You liked this post! ❤️');}
-function makePost(){let v=document.getElementById('postInput').value;if(!v){alert('Type something first, Brandon!');return;}document.getElementById('myPosts').innerHTML='<div style="background:#2A154A;padding:10px;border-radius:12px;margin-top:10px"><b>Brandon @branlofife</b><br>'+v+'<br><span style="color:#7CFF7C">✅ Posted!</span></div>'+document.getElementById('myPosts').innerHTML;document.getElementById('postInput').value='';}
-function askAI(){let v=document.getElementById('aiInput').value;if(!v) return;document.getElementById('aiChat').innerHTML+='<br><br><b>You:</b> '+v+'<br><b>Sherriffa:</b> Great idea, Brandon! I will help you grow that. Post it at 7pm for Antigua time for most likes! 🔥';document.getElementById('aiInput').value='';}
-document.getElementById('searchBox').addEventListener('keyup',function(e){if(e.key==='Enter'){alert('Searching for: '+this.value+'... Found 12 results!');}});
+function filterCountry(el,country){document.querySelectorAll('.country-grid div').forEach(d=>d.classList.remove('active'));el.classList.add('active');document.getElementById('countryMsg').innerText='Showing: '+country;}
+function likeThis(el){let s=el.querySelector('span');s.innerText=parseInt(s.innerText)+1;el.style.color='#FF6B00';}
+function makePost(){let v=document.getElementById('postInput').value;if(!v){alert('Type something first, Brando!');return;}document.getElementById('myPosts').innerHTML='<div style="background:#2A154A;padding:10px;border-radius:12px;margin-top:10px"><b>Brando @branlofife</b><br>'+v+'<br><span style="color:#7CFF7C">✅ Posted!</span></div>'+document.getElementById('myPosts').innerHTML;document.getElementById('postInput').value='';}
+function askAI(){let box=document.getElementById('aiInput');let v=box.value.trim();if(!v){alert('Type something to Sherriffa first!');return;}let chat=document.getElementById('aiChat');let reply='Great idea, Brando! Post that at 7pm Antigua time for most likes! 🔥';if(v.toLowerCase().includes('hi')||v.toLowerCase().includes('hello')) reply='Heyy Brando! 👋 I missed you! What are we posting today?';if(v.toLowerCase().includes('how')) reply='I am doing great, Brando! Ready to help you grow LikeLink to 1M users!';chat.innerHTML+='<br><br><b>You:</b> '+v+'<br><b>Sherriffa:</b> '+reply;box.value='';chat.scrollTop=chat.scrollHeight;}
+document.getElementById('aiInput').addEventListener('keypress',function(e){if(e.key==='Enter'){askAI();}});
+document.getElementById('searchBox').addEventListener('keyup',function(e){if(e.key==='Enter'){alert('Searching for: '+this.value);}});
 </script>
 </body>
 </html>
