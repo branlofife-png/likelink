@@ -1,17 +1,109 @@
 <!DOCTYPE html>
-<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LikeLink</title><style>
-body{margin:0;background:#111;color:#fff;font-family:Arial;text-align:center;padding:20px}
-img{width:120px;height:120px;border-radius:50%;border:3px solid #ff2d55}
-a{display:block;background:#fff;color:#000;padding:15px;margin:12px auto;max-width:400px;border-radius:12px;text-decoration:none;font-weight:bold}
-a:hover{background:#ff2d55;color:#fff}
-</style></head><body>
-<img src="https://i.pravatar.cc/300">
-<h1>@branlofife</h1>
-<p>My LikeLink - All my links in one place</p>
-<a href="https://instagram.com/branlofife">Instagram</a>
-<a href="https://tiktok.com/@branlofife">TikTok</a>
-<a href="https://youtube.com/@branlofife">YouTube</a>
-  <a class="btn" href="https://facebook.com/iakkeem" target="_blank">📘 Facebook</a>
-<p>Made with LikeLink</p>
-</body></html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LikeLink - Owned by Brando</title>
+<style>
+body{background:#120A23;color:white;font-family:Arial;margin:0}
+.top{background:#1E1038;padding:12px;display:flex;justify-content:space-between;align-items:center}
+.logo{color:#FF6E00;font-size:26px;font-weight:bold}
+.logo small{display:block;color:white;font-size:10px}
+button{border:0;border-radius:20px;padding:10px 16px;font-weight:bold;cursor:pointer}
+.orange{background:#FF6E00;color:white}
+.dark{background:#2E1B55;color:white;border:1px solid #FF6E00}
+.countries{display:flex;gap:8px;overflow-x:auto;padding:12px}
+.countries button.active{background:#FF6E00}
+.card{background:#241543;margin:12px;border-radius:18px;padding:14px}
+.post-img{width:100%;border-radius:14px}
+.ai{background:#241543;margin:12px;border-radius:18px;padding:14px;border:2px solid #FF6E00}
+#chat{height:120px;overflow-y:auto;background:#1E1038;border-radius:12px;padding:10px;margin:10px 0}
+input{width:70%;padding:10px;border-radius:20px;border:0}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="logo">LikeLink<small>OWNED BY BRANDO</small></div>
+  <button class="orange">JOIN</button>
+</div>
+
+<div style="padding:12px">
+  <h2>Brando @brando 👑 Owner</h2>
+  <p>248K Followers • 312 Posts</p>
+  <input id="postText" placeholder="What's linking today, Brando?">
+  <button class="orange" onclick="postIt()">Post</button>
+</div>
+
+<h3 style="padding:0 12px">🌍 Explore by Country</h3>
+<div class="countries">
+  <button class="dark active" onclick="filterCountry('All',this)">All</button>
+  <button class="dark" onclick="filterCountry('Antigua',this)">🇦🇬 Antigua</button>
+  <button class="dark" onclick="filterCountry('Jamaica',this)">🇯🇲 Jamaica</button>
+  <button class="dark" onclick="filterCountry('USA',this)">🇺🇸 USA</button>
+  <button class="dark" onclick="filterCountry('UK',this)">🇬🇧 UK</button>
+  <button class="dark" onclick="filterCountry('Nigeria',this)">🇳🇬 Nigeria</button>
+  <button class="dark" onclick="filterCountry('Barbados',this)">🇧🇧 Barbados</button>
+  <button class="dark" onclick="filterCountry('Canada',this)">🇨🇦 Canada</button>
+</div>
+
+<div id="feed"></div>
+
+<div class="ai">
+  <h3>🤖 Sherriffa AI Assistant - Online</h3>
+  <p>Hi Brando, I'm Sherriffa, your AI assistant, how can I help you today?</p>
+  <div id="chat"></div>
+  <input id="aiInput" placeholder="Ask Sherriffa anything...">
+  <button class="orange" onclick="askSherriffa()">Send</button>
+  <br><br>
+  <button class="dark" onclick="quickAsk('Plan my post')">Plan my post</button>
+  <button class="dark" onclick="quickAsk('Trending in Jamaica')">Trending in Jamaica</button>
+  <button class="dark" onclick="quickAsk('Grow my followers')">Grow my followers</button>
+</div>
+
+<script>
+let posts=[
+ {name:"Alicia J.",country:"Antigua",text:"Sunset vibes in Antigua 🌅 Nothing beats island life! #Antigua #IslandLife"},
+ {name:"Kofi Mensah",country:"Nigeria",text:"Link up in Lagos! Studio session with the family. LikeLink taking us global."},
+ {name:"Maya",country:"Jamaica",text:"Jamaica to the world! New dance video loading... 🇯🇲"},
+ {name:"Devon",country:"USA",text:"New York vibes! Who's linking up this weekend?"},
+ {name:"Nia",country:"UK",text:"London calling! Brando's app is taking over 🇬🇧"},
+ {name:"Shan",country:"Barbados",text:"Barbados beach day! LikeLink family forever ❤️"},
+ {name:"Chris",country:"Canada",text:"Toronto in the house! Love this app 🇨🇦"}
+];
+function showPosts(filter="All"){
+  let html="";
+  posts.filter(p=>filter==="All"||p.country===filter).forEach(p=>{
+    html+=`<div class="card"><b>${p.name} • ${p.country}</b><p>${p.text}</p><button class="orange">❤️ Like</button> <button class="dark">💬 Comment</button></div>`;
+  });
+  document.getElementById("feed").innerHTML=html;
+}
+function filterCountry(c,btn){
+  document.querySelectorAll('.countries button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  showPosts(c);
+}
+function postIt(){
+  let t=document.getElementById("postText").value;
+  if(!t) return;
+  posts.unshift({name:"Brando",country:"Antigua",text:t});
+  document.getElementById("postText").value="";
+  showPosts("All");
+}
+function quickAsk(q){ document.getElementById("aiInput").value=q; askSherriffa(); }
+function askSherriffa(){
+  let q=document.getElementById("aiInput").value;
+  if(!q) return;
+  let chat=document.getElementById("chat");
+  chat.innerHTML+=`<p><b>You:</b> ${q}</p>`;
+  let reply="I got you Brando! That's a great idea. Post it today at 7pm, use #LikeLink and tag 3 friends. Your link is growing! 🔥";
+  if(q.toLowerCase().includes("jamaica")) reply="Trending in Jamaica right now: Dancehall, food, and beach vibes! Post a Jamaica reel with #Jamaica #LikeLink 🇯🇲";
+  if(q.toLowerCase().includes("grow")) reply="To grow: Post 2x a day, reply to Sherriffa for ideas, and check Explore by Country to find new creators!";
+  if(q.toLowerCase().includes("plan")) reply="Your plan: 1. Morning story 2. Afternoon post about Antigua 3. Night reel. I can help you write it!";
+  chat.innerHTML+=`<p><b>Sherriffa:</b> ${reply}</p>`;
+  document.getElementById("aiInput").value="";
+  chat.scrollTop=chat.scrollHeight;
+}
+showPosts();
+</script>
+</body>
+</html>
