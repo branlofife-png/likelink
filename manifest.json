@@ -1,0 +1,21 @@
+{
+  "name": "LikeLink - Owned by Brando",
+  "short_name": "LikeLink",
+  "description": "LikeLink by Brando - Connect, Post, Vibe",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#120826",
+  "theme_color": "#120826",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=192",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
