@@ -5,66 +5,67 @@
 <title>LikeLink - Owned by Brandon</title>
 <style>
 *{box-sizing:border-box} body{margin:0;background:#170A2E;color:white;font-family:Arial}
-.top{display:flex;align-items:center;gap:12px;background:#170A2E;padding:10px;position:sticky;top:0;z-index:10;border-bottom:1px solid #333}
-.logo{font-size:22px;font-weight:900;color:#FF6B00} .logo small{display:block;color:white;font-size:8px;letter-spacing:1px}
-.search{flex:1;background:#2A154A;border-radius:20px;padding:10px 14px;color:#ccc}
-.btn{background:#FF6B00;color:white;border:0;padding:9px 16px;border-radius:20px;font-weight:bold;cursor:pointer}
+.top{display:flex;align-items:center;gap:10px;background:#170A2E;padding:10px;position:sticky;top:0;z-index:10;border-bottom:1px solid #333}
+.logo{font-size:28px;font-weight:900;color:#FF6B00;line-height:1} .logo small{display:block;color:white;font-size:8px;letter-spacing:1px}
+.search{flex:1;background:#2A154A;border:0;color:white;border-radius:20px;padding:11px 14px}
+.btn{background:#FF6B00;color:white;border:0;padding:10px 16px;border-radius:20px;font-weight:bold;cursor:pointer}
 .main{display:flex;gap:14px;padding:14px;max-width:1200px;margin:auto}
 .left{width:210px;background:#22103F;border-radius:18px;padding:14px;height:fit-content}
-.left p{margin:10px 0;cursor:pointer} .left .active{color:#FF6B00;font-weight:bold}
-.center{flex:1}
-.right{width:300px}
+.left p{margin:12px 0;cursor:pointer;padding:8px;border-radius:10px} .left p:hover{background:#2A154A} .left .active{color:#FF6B00;font-weight:bold}
+.center{flex:1} .right{width:300px}
 .card{background:#22103F;border-radius:18px;padding:14px;margin-bottom:14px}
 .profile{text-align:center} .profile img{width:90px;height:90px;border-radius:50%;border:3px solid #FF6B00;object-fit:cover}
 .stats{display:flex;justify-content:space-between;text-align:center;font-size:13px}
-.stories{display:flex;gap:10px;overflow-x:auto;padding:4px}
-.story{text-align:center;font-size:12px;min-width:62px} .story img{width:56px;height:56px;border-radius:50%;border:3px solid #FF6B00;object-fit:cover}
+.stories{display:flex;gap:10px;overflow-x:auto} .story{text-align:center;font-size:12px;min-width:62px;cursor:pointer} .story img{width:56px;height:56px;border-radius:50%;border:3px solid #FF6B00;object-fit:cover}
 .postbox{display:flex;gap:10px;align-items:center} .postbox img{width:40px;height:40px;border-radius:50%}
 .postbox input{flex:1;background:#2A154A;border:0;color:white;padding:12px;border-radius:20px}
 .feed img.mainimg{width:100%;border-radius:14px;margin-top:10px}
-.country-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.country-grid div{background:#2A154A;padding:10px;border-radius:12px;font-size:14px}
-.country-grid .active{background:#FF6B00}
+.country-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px} .country-grid div{background:#2A154A;padding:10px;border-radius:12px;font-size:14px;cursor:pointer;text-align:center} .country-grid .active{background:#FF6B00}
 .ai{display:flex;gap:10px;align-items:center} .ai img{width:50px;height:50px;border-radius:50%;border:2px solid #FF6B00}
 .chat{background:#2A154A;padding:10px;border-radius:12px;font-size:13px;margin-top:10px}
+.likeBtn{cursor:pointer} .hidden{display:none}
 @media(max-width:900px){.left,.right{display:none} .main{padding:8px}}
 </style>
 </head>
 <body>
-<div class="top"><div class="logo">LikeLink<small>OWNED BY BRANDON</small></div><div class="search">🔍 Search LikeLink... people, posts, #hashtags, countries</div><button class="btn">+ Create</button><span>🔔</span><span>👤</span></div>
+<div class="top"><div class="logo">LikeLink<small>OWNED BY BRANDON</small></div><input class="search" id="searchBox" placeholder="🔍 Search LikeLink..."><button class="btn" onclick="alert('Create Post - Coming soon! What do you want to post, Brandon?')">+ Create</button></div>
 
 <div class="main">
 <div class="left">
-<div class="profile"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300"><h3 style="margin:6px 0 0">Brando</h3><p style="color:#aaa;font-size:12px">@branlofife</p><p style="color:#FFD700;font-size:11px">⭐ OWNER • LIKE 🇦🇬</p></div>
+<div class="profile"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300"><h3 style="margin:6px 0 0">Brandon</h3><p style="color:#aaa;font-size:12px">@branlofife</p><p style="color:#FFD700;font-size:11px">⭐ OWNER • LIKE 🇦🇬</p></div>
 <div class="stats"><div><b>248K</b><br>Followers</div><div><b>1.2K</b><br>Following</div><div><b>312</b><br>Posts</div></div>
-<p class="active">🏠 Home</p><p>🔍 Explore</p><p>🎬 Reels</p><p>💬 Messages <span style="background:red;padding:2px 7px;border-radius:10px">3</span></p><p>🔔 Notifications <span style="background:red;padding:2px 7px;border-radius:10px">12</span></p><p>🔖 Bookmarks</p><p>👥 Communities</p><p>📅 Events</p><p>🛒 Marketplace</p><p>⚙️ Settings</p>
-<div class="card" style="background:#2A154A"><b>Brando's Network</b><p style="color:#7CFF7C">Your link is growing +8.4% this week</p><button class="btn" style="width:100%">+ Create Post</button></div>
+<p class="active" onclick="showPage('home',this)">🏠 Home</p><p onclick="showPage('explore',this)">🔍 Explore</p><p onclick="alert('Reels coming soon!')">🎬 Reels</p><p onclick="alert('You have 3 new messages!')">💬 Messages <span style="background:red;padding:2px 7px;border-radius:10px">3</span></p><p onclick="alert('You have 12 notifications!')">🔔 Notifications <span style="background:red;padding:2px 7px;border-radius:10px">12</span></p><p onclick="alert('Saved posts!')">🔖 Bookmarks</p><p onclick="alert('Marketplace coming soon!')">🛒 Marketplace</p><p onclick="alert('Settings')">⚙️ Settings</p>
+<button class="btn" style="width:100%" onclick="makePost()">+ Create Post</button>
 </div>
 
 <div class="center">
+<div id="homePage">
 <div class="card"><div class="stories">
-<div class="story"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><br>Your Story</div>
-<div class="story"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><br>Alicia<br>2h</div>
-<div class="story"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><br>Kofi<br>4h</div>
-<div class="story"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200"><br>Maya<br>5h</div>
-<div class="story"><img src="https://images.unsplash.com/photo-1506794778202-cad84c0b8f9d?w=200"><br>Jamaica<br>7h</div>
-<div class="story"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200"><br>Nia<br>9h</div>
-<div class="story"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200"><br>Devon<br>12h</div>
+<div class="story" onclick="alert('Your Story - Add a story!')"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><br>Your Story</div>
+<div class="story" onclick="alert('Alicia story - Sunset in Antigua')"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><br>Alicia</div>
+<div class="story" onclick="alert('Kofi story')"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><br>Kofi</div>
+<div class="story" onclick="alert('Maya story')"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200"><br>Maya</div>
+<div class="story" onclick="alert('Jamaica story')"><img src="https://images.unsplash.com/photo-1506794778202-cad84c0b8f9d?w=200"><br>Jamaica</div>
 </div></div>
-
-<div class="card"><div class="postbox"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><input placeholder="What's linking today, Brando?"></div><p>📷 Photo &nbsp; 🎥 Video &nbsp; 😊 Feeling &nbsp; 📍 Location &nbsp; <button class="btn" style="float:right">Post</button></p></div>
-
-<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Alicia J.</b> <span style="color:#aaa">@alicia • 2h • Antigua</span><br>Sunset vibes in Antigua 🌅 Nothing beats island life and energy. New music loading soon... 🎶 #Antigua #IslandLife #NewMusic</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"><p>❤️ 12.4K &nbsp; 💬 842 &nbsp; 🔁 1.1K</p></div>
-
-<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><div><b>Kofi Mensah</b> <span style="color:#aaa">@kofi • 5h • Nigeria</span><br>Link up in Lagos! Studio session with the family. LikeLink taking us global. 🌍</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800"><p>❤️ 8,932 &nbsp; 💬 421 &nbsp; 🔁 587</p></div>
+<div class="card"><div class="postbox"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><input id="postInput" placeholder="What's linking today, Brandon?"></div><p style="text-align:right"><button class="btn" onclick="makePost()">Post</button></p><div id="myPosts"></div></div>
+<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Alicia J.</b> <span style="color:#aaa">@alicia • 2h • Antigua</span><br>Sunset vibes in Antigua 🌅 #Antigua</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"><p><span class="likeBtn" onclick="likeThis(this)">❤️ <span>12400</span> Like</span> &nbsp; <span class="likeBtn" onclick="alert('Comments: Beautiful! 🔥')">💬 842 Comments</span></p></div>
+</div>
+<div id="explorePage" class="hidden"><div class="card"><h2>🔍 Explore</h2><p>Trending in Antigua, Jamaica, Nigeria...</p><img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800" style="width:100%;border-radius:14px"><p>🔥 Trending #1 - Lagos Studio Session</p><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" style="width:100%;border-radius:14px"><p>🔥 Trending #2 - Antigua Sunset</p></div></div>
 </div>
 
 <div class="right">
-<div class="card"><b>🌍 Explore by Country</b><p style="color:#aaa;font-size:12px">Discover creators near you</p><div class="country-grid"><div class="active">🇦🇬 Antigua</div><div>🇯🇲 Jamaica</div><div>🇺🇸 USA</div><div>🇬🇧 UK</div><div>🇳🇬 Nigeria</div><div>🇧🇧 Barbados</div><div>🇨🇦 Canada</div><div>See all →</div></div></div>
-
-<div class="card"><b>Sherriffa AI Assistant</b><div class="ai"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Sherriffa AI Assistant</b><br><span style="color:#7CFF7C;font-size:12px">● Online • Always here to help</span></div></div><div class="chat">Hi Brando, I'm Sherriffa, your AI assistant. How can I help you today?</div><p style="font-size:12px"> <span style="background:#2A154A;padding:5px 10px;border-radius:15px">Plan my post</span> <span style="background:#2A154A;padding:5px 10px;border-radius:15px">Trending in Jamaica</span> <span style="background:#2A154A;padding:5px 10px;border-radius:15px">Grow my followers</span></p><div class="postbox"><input placeholder="Ask Sherriffa anything..."><button class="btn">➤</button></div></div>
-<div style="text-align:center;font-size:11px;color:#888">LikeLink © 2026 • Owned by Brando</div>
+<div class="card"><b>🌍 Explore by Country</b><p style="color:#aaa;font-size:12px">Tap a country to filter</p><div class="country-grid"><div class="active" onclick="filterCountry(this,'Antigua')">🇦🇬 Antigua</div><div onclick="filterCountry(this,'Jamaica')">🇯🇲 Jamaica</div><div onclick="filterCountry(this,'USA')">🇺🇸 USA</div><div onclick="filterCountry(this,'UK')">🇬🇧 UK</div><div onclick="filterCountry(this,'Nigeria')">🇳🇬 Nigeria</div><div onclick="filterCountry(this,'Barbados')">🇧🇧 Barbados</div></div><p id="countryMsg" style="color:#7CFF7C">Showing: Antigua</p></div>
+<div class="card"><b>Sherriffa AI Assistant</b><div class="ai"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Sherriffa AI</b><br><span style="color:#7CFF7C;font-size:12px">● Online</span></div></div><div class="chat" id="aiChat">Hi Brandon, I'm Sherriffa! How can I help you today?</div><div class="postbox" style="margin-top:10px"><input id="aiInput" placeholder="Ask Sherriffa..."><button class="btn" onclick="askAI()">➤</button></div></div>
+<div style="text-align:center;font-size:11px;color:#888">LikeLink © 2026 • Owned by Brandon</div>
 </div>
 </div>
+<script>
+function showPage(page,el){document.querySelectorAll('.left p').forEach(p=>p.classList.remove('active'));el.classList.add('active');document.getElementById('homePage').classList.toggle('hidden',page!=='home');document.getElementById('explorePage').classList.toggle('hidden',page!=='explore');}
+function filterCountry(el,country){document.querySelectorAll('.country-grid div').forEach(d=>d.classList.remove('active'));el.classList.add('active');document.getElementById('countryMsg').innerText='Showing: '+country+' - Loading creators from '+country+'...';}
+function likeThis(el){let s=el.querySelector('span');let n=parseInt(s.innerText);s.innerText=n+1;el.style.color='#FF6B00';alert('You liked this post! ❤️');}
+function makePost(){let v=document.getElementById('postInput').value;if(!v){alert('Type something first, Brandon!');return;}document.getElementById('myPosts').innerHTML='<div style="background:#2A154A;padding:10px;border-radius:12px;margin-top:10px"><b>Brandon @branlofife</b><br>'+v+'<br><span style="color:#7CFF7C">✅ Posted!</span></div>'+document.getElementById('myPosts').innerHTML;document.getElementById('postInput').value='';}
+function askAI(){let v=document.getElementById('aiInput').value;if(!v) return;document.getElementById('aiChat').innerHTML+='<br><br><b>You:</b> '+v+'<br><b>Sherriffa:</b> Great idea, Brandon! I will help you grow that. Post it at 7pm for Antigua time for most likes! 🔥';document.getElementById('aiInput').value='';}
+document.getElementById('searchBox').addEventListener('keyup',function(e){if(e.key==='Enter'){alert('Searching for: '+this.value+'... Found 12 results!');}});
+</script>
 </body>
 </html>
