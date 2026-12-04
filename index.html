@@ -4,78 +4,67 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LikeLink - Owned by Brandon</title>
 <style>
-body{background:#128A2E;color:white;font-family:Arial;margin:0;padding-bottom:40px}
-.top{background:#128A2E;padding:12px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
-.logo{color:#FF6B00;font-size:26px;font-weight:bold}
-.logo small{display:block;color:white;font-size:10px}
-button{border:0;border-radius:20px;padding:10px 16px;font-weight:bold;cursor:pointer}
-.orange{background:#FF6B00;color:white}
-.dark{background:#2E1B55;color:white;border:1px solid #FF6B00}
-.countries{display:flex;gap:8px;overflow-x:auto;padding:12px}
-.countries button.active{background:#FF6B00}
-.hero{text-align:center;padding:10px}
-.hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #FF6B00}
-.card{background:white;color:#111;border-radius:16px;margin:12px;padding:14px}
-.card img{width:100%;border-radius:12px}
-.badge{background:#FF6B00;color:white;padding:4px 10px;border-radius:20px;font-size:12px}
-.price{font-size:22px;font-weight:bold}
-.owner{background:#2E1B55;border-radius:16px;margin:12px;padding:16px;text-align:center}
-.owner img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid #FF6B00}
-input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin:6px 0;box-sizing:border-box}
-.footer{text-align:center;font-size:12px;opacity:.9;padding:10px}
+*{box-sizing:border-box} body{margin:0;background:#170A2E;color:white;font-family:Arial}
+.top{display:flex;align-items:center;gap:12px;background:#170A2E;padding:10px;position:sticky;top:0;z-index:10;border-bottom:1px solid #333}
+.logo{font-size:22px;font-weight:900;color:#FF6B00} .logo small{display:block;color:white;font-size:8px;letter-spacing:1px}
+.search{flex:1;background:#2A154A;border-radius:20px;padding:10px 14px;color:#ccc}
+.btn{background:#FF6B00;color:white;border:0;padding:9px 16px;border-radius:20px;font-weight:bold;cursor:pointer}
+.main{display:flex;gap:14px;padding:14px;max-width:1200px;margin:auto}
+.left{width:210px;background:#22103F;border-radius:18px;padding:14px;height:fit-content}
+.left p{margin:10px 0;cursor:pointer} .left .active{color:#FF6B00;font-weight:bold}
+.center{flex:1}
+.right{width:300px}
+.card{background:#22103F;border-radius:18px;padding:14px;margin-bottom:14px}
+.profile{text-align:center} .profile img{width:90px;height:90px;border-radius:50%;border:3px solid #FF6B00;object-fit:cover}
+.stats{display:flex;justify-content:space-between;text-align:center;font-size:13px}
+.stories{display:flex;gap:10px;overflow-x:auto;padding:4px}
+.story{text-align:center;font-size:12px;min-width:62px} .story img{width:56px;height:56px;border-radius:50%;border:3px solid #FF6B00;object-fit:cover}
+.postbox{display:flex;gap:10px;align-items:center} .postbox img{width:40px;height:40px;border-radius:50%}
+.postbox input{flex:1;background:#2A154A;border:0;color:white;padding:12px;border-radius:20px}
+.feed img.mainimg{width:100%;border-radius:14px;margin-top:10px}
+.country-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.country-grid div{background:#2A154A;padding:10px;border-radius:12px;font-size:14px}
+.country-grid .active{background:#FF6B00}
+.ai{display:flex;gap:10px;align-items:center} .ai img{width:50px;height:50px;border-radius:50%;border:2px solid #FF6B00}
+.chat{background:#2A154A;padding:10px;border-radius:12px;font-size:13px;margin-top:10px}
+@media(max-width:900px){.left,.right{display:none} .main{padding:8px}}
 </style>
 </head>
 <body>
-<div class="top">
-<div class="logo">LikeLink<small>Owned by Brandon • Made in Antigua</small></div>
-<div><button class="dark" onclick="document.body.style.background=document.body.style.background=='white'?'#128A2E':'white';document.body.style.color=document.body.style.color=='black'?'white':'black'">🌙 Dark</button> <button class="orange">+ Post</button></div>
+<div class="top"><div class="logo">LikeLink<small>OWNED BY BRANDON</small></div><div class="search">🔍 Search LikeLink... people, posts, #hashtags, countries</div><button class="btn">+ Create</button><span>🔔</span><span>👤</span></div>
+
+<div class="main">
+<div class="left">
+<div class="profile"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300"><h3 style="margin:6px 0 0">Brando</h3><p style="color:#aaa;font-size:12px">@branlofife</p><p style="color:#FFD700;font-size:11px">⭐ OWNER • LIKE 🇦🇬</p></div>
+<div class="stats"><div><b>248K</b><br>Followers</div><div><b>1.2K</b><br>Following</div><div><b>312</b><br>Posts</div></div>
+<p class="active">🏠 Home</p><p>🔍 Explore</p><p>🎬 Reels</p><p>💬 Messages <span style="background:red;padding:2px 7px;border-radius:10px">3</span></p><p>🔔 Notifications <span style="background:red;padding:2px 7px;border-radius:10px">12</span></p><p>🔖 Bookmarks</p><p>👥 Communities</p><p>📅 Events</p><p>🛒 Marketplace</p><p>⚙️ Settings</p>
+<div class="card" style="background:#2A154A"><b>Brando's Network</b><p style="color:#7CFF7C">Your link is growing +8.4% this week</p><button class="btn" style="width:100%">+ Create Post</button></div>
 </div>
 
-<div class="countries">
-<button class="active">🌍 All</button><button>🇦🇬 Antigua</button><button>🇯🇲 Jamaica</button><button>🇹🇹 Trinidad</button><button>🇧🇧 Barbados</button><button>🇺🇸 USA</button><button>🇬🇧 UK</button><button>🇨🇦 Canada</button>
+<div class="center">
+<div class="card"><div class="stories">
+<div class="story"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><br>Your Story</div>
+<div class="story"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><br>Alicia<br>2h</div>
+<div class="story"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><br>Kofi<br>4h</div>
+<div class="story"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200"><br>Maya<br>5h</div>
+<div class="story"><img src="https://images.unsplash.com/photo-1506794778202-cad84c0b8f9d?w=200"><br>Jamaica<br>7h</div>
+<div class="story"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200"><br>Nia<br>9h</div>
+<div class="story"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200"><br>Devon<br>12h</div>
+</div></div>
+
+<div class="card"><div class="postbox"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200"><input placeholder="What's linking today, Brando?"></div><p>📷 Photo &nbsp; 🎥 Video &nbsp; 😊 Feeling &nbsp; 📍 Location &nbsp; <button class="btn" style="float:right">Post</button></p></div>
+
+<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Alicia J.</b> <span style="color:#aaa">@alicia • 2h • Antigua</span><br>Sunset vibes in Antigua 🌅 Nothing beats island life and energy. New music loading soon... 🎶 #Antigua #IslandLife #NewMusic</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"><p>❤️ 12.4K &nbsp; 💬 842 &nbsp; 🔁 1.1K</p></div>
+
+<div class="card feed"><div class="postbox"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200"><div><b>Kofi Mensah</b> <span style="color:#aaa">@kofi • 5h • Nigeria</span><br>Link up in Lagos! Studio session with the family. LikeLink taking us global. 🌍</div></div><img class="mainimg" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800"><p>❤️ 8,932 &nbsp; 💬 421 &nbsp; 🔁 587</p></div>
 </div>
 
-<div class="hero">
-<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" alt="Sherriffa">
-<h1>Hi, I'm Sherriffa 👋</h1>
-<p>Welcome to LikeLink! Buy, Sell & Connect in the Caribbean ❤️</p>
-<button class="orange">❤️ Follow Sherriffa</button>
-<button class="dark">💬 Message</button>
-</div>
+<div class="right">
+<div class="card"><b>🌍 Explore by Country</b><p style="color:#aaa;font-size:12px">Discover creators near you</p><div class="country-grid"><div class="active">🇦🇬 Antigua</div><div>🇯🇲 Jamaica</div><div>🇺🇸 USA</div><div>🇬🇧 UK</div><div>🇳🇬 Nigeria</div><div>🇧🇧 Barbados</div><div>🇨🇦 Canada</div><div>See all →</div></div></div>
 
-<div class="card">
-<span class="badge">🔥 HOT DEAL • Antigua</span>
-<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Watch">
-<h2>Stylish Watch - Like New</h2>
-<p>⭐ 4.9 • Seller: Sherriffa • St. John's, Antigua</p>
-<p class="price">$85 EC <span style="color:#FF6B00">• In Stock</span></p>
-<button class="orange" style="width:100%">🛒 Buy Now</button>
+<div class="card"><b>Sherriffa AI Assistant</b><div class="ai"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200"><div><b>Sherriffa AI Assistant</b><br><span style="color:#7CFF7C;font-size:12px">● Online • Always here to help</span></div></div><div class="chat">Hi Brando, I'm Sherriffa, your AI assistant. How can I help you today?</div><p style="font-size:12px"> <span style="background:#2A154A;padding:5px 10px;border-radius:15px">Plan my post</span> <span style="background:#2A154A;padding:5px 10px;border-radius:15px">Trending in Jamaica</span> <span style="background:#2A154A;padding:5px 10px;border-radius:15px">Grow my followers</span></p><div class="postbox"><input placeholder="Ask Sherriffa anything..."><button class="btn">➤</button></div></div>
+<div style="text-align:center;font-size:11px;color:#888">LikeLink © 2026 • Owned by Brando</div>
 </div>
-
-<div class="card">
-<span class="badge">✨ NEW • Jamaica</span>
-<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Sneakers">
-<h2>Red Nike Sneakers - Size 9</h2>
-<p>⭐ 5.0 • Seller: Brandon • Kingston</p>
-<p class="price">$120 USD</p>
-<button class="orange" style="width:100%">🛒 Buy Now</button>
 </div>
-
-<div class="owner">
-<img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Brandon">
-<h2>Brandon - Founder & Owner</h2>
-<p>From Green Bay, Antigua 🇦🇬 • Building LikeLink for the Caribbean</p>
-<button class="orange">Follow Brandon</button>
-</div>
-
-<div class="card">
-<h2>📝 Create a Post</h2>
-<input placeholder="What are you selling today?">
-<select><option>Choose Country</option><option>Antigua</option><option>Jamaica</option><option>Trinidad</option><option>Barbados</option><option>USA</option></select>
-<input placeholder="Price - e.g. $50 EC">
-<button class="orange" style="width:100%">Post to LikeLink 🚀</button>
-</div>
-
-<div class="footer">LikeLink © 2026 • Owned by Brandon • Antigua & Barbuda 🇦🇬<br>Made with ❤️ in the Caribbean</div>
 </body>
 </html>
