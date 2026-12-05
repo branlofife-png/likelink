@@ -64,4 +64,15 @@ function clickMenu(el,t){document.querySelectorAll('.menu div').forEach(d=>d.cla
 function postNow(){let v=document.getElementById('postInput').value;if(!v) return openBox('Type something first, Brando!');openBox('Posted! Your post: '+v)}
 function openAdmin(){document.getElementById('mTitle').innerText='OWNER ADMIN - Brando Only';document.getElementById('mText').innerText='You are the OWNER. View any profile and message. If they break the rules, REMOVE them!';let users=[{n:'Alicia J. - Antigua',u:'@alicia',img:'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=60',m:'Hey Brando! Love LikeLink! New music soon!',p:'Beach sunset post - 12.4K likes',f:'248K followers'},{n:'Kofi Mensah - Nigeria',u:'@kofi',img:'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=60',m:'Link up in Lagos! Studio session!',p:'Studio post - 8.9K likes',f:'120K followers'},{n:'Maya R. - Jamaica',u:'@maya',img:'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=60',m:'Thanks for adding me!',p:'Dance video - 5.2K likes',f:'89K followers'},{n:'Bad User - Spam',u:'@baduser',img:'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=60',m:'BUY THIS NOW!!! CLICK LINK!!! SPAM!!!',p:'Spam post - BREAKING RULES!',f:'12 followers'}];let h='';users.forEach(u=>{h+=`<div class="userrow"><img src="${u.img}"><div><b>${u.n} ${u.u}</b><br><small>${u.f}</small><br><small>Post: ${u.p}</small><br><small>Message: ${u.m}</small><br><button style="background:#0072ff;color:white" onclick="alert('PROFILE of ${u.n}: ${u.f} | Post: ${u.p}')">View Profile</button><button style="background:#ffcc00" onclick="alert('MESSAGE from ${u.n}: ${u.m}')">View Message</button><button style="background:red;color:white" onclick="this.innerText='REMOVED';this.parentElement.parentElement.style.opacity='0.4';alert('User REMOVED! Good job Boss!')">REMOVE USER</button></div></div>`});document.getElementById('mUsers').innerHTML=h;document.getElementById('modal').style.display='flex'}
 let sb=localStorage.getItem('ll_bg');if(sb)document.querySelector('.nature').style.backgroundImage=`url('${sb}')`;let sw=localStorage.getItem('ll_wall');if(sw)document.querySelectorAll('.box').forEach(w=>w.style.background=sw);
-</script></body></html>
+ // SECRET OWNER KEY - Only Brando knows this!
+document.addEventListener('keydown', function(e){
+  if(e.key === 'a' && e.ctrlKey){
+    let code = prompt('Enter OWNER CODE, Boss:');
+    if(code === 'BRANDO123'){
+      document.getElementById('adminBtn').style.display = 'block';
+      alert('Welcome back, OWNER! Admin button is now showing for you only!');
+    } else {
+      alert('Wrong code! This is for OWNER only!');
+    }
+  }
+});</script></body></html>
